@@ -1,0 +1,5 @@
+name: agnet-cloud-environment
+config:
+  type: cloud
+  networking:
+    type: unrestricted
